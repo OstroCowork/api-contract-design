@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "type": "prompts",
+  "slug": "api-contract-design",
+  "displayName": "Typed API & DTO Contract Specification",
+  "version": "1.0.0",
+  "category": "engineering",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Designs strict TypeScript DTO interfaces, validation schemas, error codes, and idempotent handler contracts.",
+  "variables": [
+    "feature"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/api-contract-design#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/api-contract-design/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/api-contract-design.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/api-contract-design"
+  }
+}
